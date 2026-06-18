@@ -1,0 +1,9 @@
+build/
+*.o
+*.swp
+.DS_Store
+__pycache__/
+*.egg-info/
+snapshots/
+*.h5
+*.npz
